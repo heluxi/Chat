@@ -26,7 +26,7 @@ The interface follows the layout of WeChat. The repository contains both the des
 - Database backup and restore
 
 <p align="center">
-  <img src="docs/login.jpg" width="480" alt="Login window">
+  <img src="docs/image.png" width="480" alt="Login window">
 </p>
 
 ## Architecture
