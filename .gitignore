@@ -1,0 +1,21 @@
+# Qt Creator & C++ build outputs
+build-*/
+*.pro.user
+*.pro.user.*
+*.o
+*.obj
+*.moc
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile
+Makefile.*
+debug/
+release/
+
+# Logs, caches & local runtime artifacts
+*.log
+*.dxvk-cache
+*.db-journal
+.DS_Store
+Thumbs.db

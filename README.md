@@ -84,7 +84,6 @@ Black-box functional, interface and security tests (login with wrong credentials
 - No voice or video calls.
 - The server handles all clients in the Qt event loop; for higher concurrency, I/O multiplexing (`epoll`) and a worker thread pool would be the next step (see my [Webserver](https://github.com/heluxi/Webserver) project for that design).
 - Traffic and stored data are not encrypted.
-- The `build-*` folders are Qt Creator build output and are not needed to build the project.
 
 ## Acknowledgements
 
